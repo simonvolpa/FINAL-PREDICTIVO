@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f97105c252b729b3129bd299d6f46dc3 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f97105c252b729b3129bd299d6f46dc3" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f97105c252b729b3129bd299d6f46dc3 = L.map(
+                "map_f97105c252b729b3129bd299d6f46dc3",
+                {
+                    center: [-34.6, -58.44],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_675d3ac0213eb03f0719139ea770ee5c = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_675d3ac0213eb03f0719139ea770ee5c.addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+            var circle_marker_5c88eca5ec3760e820a78e03d2b7947e = L.circleMarker(
+                [-34.59734, -58.48564],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_0729252933dd54147bcd7a3c73b71be0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3a21746a483e0e5c87688e4032f87fc6 = $(`<div id="html_3a21746a483e0e5c87688e4032f87fc6" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Villa del Parque<br>     <b>Precio m²:</b> 1552<br>     <b>Percentil Barrio:</b> 0.09<br>     <b>Score:</b> 8.5<br>     <b>Ambientes:</b> 3.0<br>     <b>Sup Total:</b> 116.0 m²     </div>`)[0];
+                popup_0729252933dd54147bcd7a3c73b71be0.setContent(html_3a21746a483e0e5c87688e4032f87fc6);
+            
+        
+
+        circle_marker_5c88eca5ec3760e820a78e03d2b7947e.bindPopup(popup_0729252933dd54147bcd7a3c73b71be0)
+        ;
+
+        
+    
+    
+            var circle_marker_e37dd8b0b9dda9914415a4f79c3f558f = L.circleMarker(
+                [-34.604076, -58.38682],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_5e1c749757663f12a0fe4f597cafe6e1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0d8b38331b5ffabe037ac7f4a92e52dd = $(`<div id="html_0d8b38331b5ffabe037ac7f4a92e52dd" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> San Nicolás<br>     <b>Precio m²:</b> 1200<br>     <b>Percentil Barrio:</b> 0.09<br>     <b>Score:</b> 6.5<br>     <b>Ambientes:</b> 2.0<br>     <b>Sup Total:</b> 65.0 m²     </div>`)[0];
+                popup_5e1c749757663f12a0fe4f597cafe6e1.setContent(html_0d8b38331b5ffabe037ac7f4a92e52dd);
+            
+        
+
+        circle_marker_e37dd8b0b9dda9914415a4f79c3f558f.bindPopup(popup_5e1c749757663f12a0fe4f597cafe6e1)
+        ;
+
+        
+    
+    
+            var circle_marker_c58253e8b24f7a0d2ef6bf5ce4376543 = L.circleMarker(
+                [-34.60672, -58.39046],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_2672e08ec9a131e78a3fcc10df8647e8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4b424db66fd240e195889608faea51c7 = $(`<div id="html_4b424db66fd240e195889608faea51c7" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> San Nicolás<br>     <b>Precio m²:</b> 1082<br>     <b>Percentil Barrio:</b> 0.04<br>     <b>Score:</b> 6.5<br>     <b>Ambientes:</b> 3.0<br>     <b>Sup Total:</b> 61.0 m²     </div>`)[0];
+                popup_2672e08ec9a131e78a3fcc10df8647e8.setContent(html_4b424db66fd240e195889608faea51c7);
+            
+        
+
+        circle_marker_c58253e8b24f7a0d2ef6bf5ce4376543.bindPopup(popup_2672e08ec9a131e78a3fcc10df8647e8)
+        ;
+
+        
+    
+    
+            var circle_marker_ef5f686eb9d26261b67f9f7b6cf4a013 = L.circleMarker(
+                [-34.58948, -58.37877],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_7fafee16336e66a453c0ff97e51eee75 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a643e9b52c8f302222425ccf5afc077e = $(`<div id="html_a643e9b52c8f302222425ccf5afc077e" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Retiro<br>     <b>Precio m²:</b> 937<br>     <b>Percentil Barrio:</b> 0.00<br>     <b>Score:</b> 10.0<br>     <b>Ambientes:</b> 3.0<br>     <b>Sup Total:</b> 190.0 m²     </div>`)[0];
+                popup_7fafee16336e66a453c0ff97e51eee75.setContent(html_a643e9b52c8f302222425ccf5afc077e);
+            
+        
+
+        circle_marker_ef5f686eb9d26261b67f9f7b6cf4a013.bindPopup(popup_7fafee16336e66a453c0ff97e51eee75)
+        ;
+
+        
+    
+    
+            var circle_marker_1c800337f9c82270d18e3e1488ae7c7c = L.circleMarker(
+                [-34.61563, -58.413513],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.0, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_c8ae0d17be601b77b0324813866dd1c2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_930de8a144b4c766a5a31b50cadcfa29 = $(`<div id="html_930de8a144b4c766a5a31b50cadcfa29" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Boedo<br>     <b>Precio m²:</b> 1356<br>     <b>Percentil Barrio:</b> 0.08<br>     <b>Score:</b> 7.0<br>     <b>Ambientes:</b> 1.0<br>     <b>Sup Total:</b> 59.0 m²     </div>`)[0];
+                popup_c8ae0d17be601b77b0324813866dd1c2.setContent(html_930de8a144b4c766a5a31b50cadcfa29);
+            
+        
+
+        circle_marker_1c800337f9c82270d18e3e1488ae7c7c.bindPopup(popup_c8ae0d17be601b77b0324813866dd1c2)
+        ;
+
+        
+    
+    
+            var circle_marker_e64497f28565d4a47ff704589b40551b = L.circleMarker(
+                [-34.63363, -58.42307],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_75d367420b725a64fe1a062b98e8887e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_061384f44e4c7593acc9a0bc9c220e07 = $(`<div id="html_061384f44e4c7593acc9a0bc9c220e07" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Boedo<br>     <b>Precio m²:</b> 1227<br>     <b>Percentil Barrio:</b> 0.03<br>     <b>Score:</b> 6.0<br>     <b>Ambientes:</b> 3.0<br>     <b>Sup Total:</b> 44.0 m²     </div>`)[0];
+                popup_75d367420b725a64fe1a062b98e8887e.setContent(html_061384f44e4c7593acc9a0bc9c220e07);
+            
+        
+
+        circle_marker_e64497f28565d4a47ff704589b40551b.bindPopup(popup_75d367420b725a64fe1a062b98e8887e)
+        ;
+
+        
+    
+    
+            var circle_marker_01e706318dd1ee4fc0890e55c464b081 = L.circleMarker(
+                [-34.568047, -58.444157],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_ece66cce0fd0e9caaddfb671239b8258 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_158eeb4017e68379b32e47d070ed5994 = $(`<div id="html_158eeb4017e68379b32e47d070ed5994" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Palermo<br>     <b>Precio m²:</b> 1849<br>     <b>Percentil Barrio:</b> 0.06<br>     <b>Score:</b> 7.5<br>     <b>Ambientes:</b> 2.0<br>     <b>Sup Total:</b> 86.0 m²     </div>`)[0];
+                popup_ece66cce0fd0e9caaddfb671239b8258.setContent(html_158eeb4017e68379b32e47d070ed5994);
+            
+        
+
+        circle_marker_01e706318dd1ee4fc0890e55c464b081.bindPopup(popup_ece66cce0fd0e9caaddfb671239b8258)
+        ;
+
+        
+    
+    
+            var circle_marker_e146b2810fe2204c60dcd5e7b9386a74 = L.circleMarker(
+                [-34.56553, -58.440742],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.0, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_f6a8e8ed1771d9cbc856c73218c18cc4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3f00c035b14d9bd3f9ee0bcfe4cc4d96 = $(`<div id="html_3f00c035b14d9bd3f9ee0bcfe4cc4d96" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Palermo<br>     <b>Precio m²:</b> 1885<br>     <b>Percentil Barrio:</b> 0.07<br>     <b>Score:</b> 7.0<br>     <b>Ambientes:</b> 4.0<br>     <b>Sup Total:</b> 78.0 m²     </div>`)[0];
+                popup_f6a8e8ed1771d9cbc856c73218c18cc4.setContent(html_3f00c035b14d9bd3f9ee0bcfe4cc4d96);
+            
+        
+
+        circle_marker_e146b2810fe2204c60dcd5e7b9386a74.bindPopup(popup_f6a8e8ed1771d9cbc856c73218c18cc4)
+        ;
+
+        
+    
+    
+            var circle_marker_859e122ad2e6a2c5bc982544e2a83fc3 = L.circleMarker(
+                [-34.59784, -58.41179],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_cab30a44cff800fa10ec442b6cdc6559 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_959c8da3e541ce3627c0353a5477d650 = $(`<div id="html_959c8da3e541ce3627c0353a5477d650" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Palermo<br>     <b>Precio m²:</b> 1799<br>     <b>Percentil Barrio:</b> 0.05<br>     <b>Score:</b> 6.5<br>     <b>Ambientes:</b> 2.0<br>     <b>Sup Total:</b> 100.0 m²     </div>`)[0];
+                popup_cab30a44cff800fa10ec442b6cdc6559.setContent(html_959c8da3e541ce3627c0353a5477d650);
+            
+        
+
+        circle_marker_859e122ad2e6a2c5bc982544e2a83fc3.bindPopup(popup_cab30a44cff800fa10ec442b6cdc6559)
+        ;
+
+        
+    
+    
+            var circle_marker_5e3b21f849267582f5463a36b263ce94 = L.circleMarker(
+                [-34.57105, -58.44301],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_70d352fed6b5f6bb0dcea7617a6f867f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ee62e3e02a130c15eaedaf3744264803 = $(`<div id="html_ee62e3e02a130c15eaedaf3744264803" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Palermo<br>     <b>Precio m²:</b> 1844<br>     <b>Percentil Barrio:</b> 0.06<br>     <b>Score:</b> 9.0<br>     <b>Ambientes:</b> 5.0<br>     <b>Sup Total:</b> 135.0 m²     </div>`)[0];
+                popup_70d352fed6b5f6bb0dcea7617a6f867f.setContent(html_ee62e3e02a130c15eaedaf3744264803);
+            
+        
+
+        circle_marker_5e3b21f849267582f5463a36b263ce94.bindPopup(popup_70d352fed6b5f6bb0dcea7617a6f867f)
+        ;
+
+        
+    
+    
+            var circle_marker_8d637847167d6b237ba4dd32d6c8d787 = L.circleMarker(
+                [-34.59368, -58.43126],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.0, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_f98607f5948ccbc82e1e3e2f7f2aec5b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_db1a2c878c45680b7a2312783a193354 = $(`<div id="html_db1a2c878c45680b7a2312783a193354" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Palermo<br>     <b>Precio m²:</b> 1375<br>     <b>Percentil Barrio:</b> 0.01<br>     <b>Score:</b> 7.0<br>     <b>Ambientes:</b> 3.0<br>     <b>Sup Total:</b> 152.0 m²     </div>`)[0];
+                popup_f98607f5948ccbc82e1e3e2f7f2aec5b.setContent(html_db1a2c878c45680b7a2312783a193354);
+            
+        
+
+        circle_marker_8d637847167d6b237ba4dd32d6c8d787.bindPopup(popup_f98607f5948ccbc82e1e3e2f7f2aec5b)
+        ;
+
+        
+    
+    
+            var circle_marker_9af3a89e8dbd8d1150182e584d93366c = L.circleMarker(
+                [-34.568047, -58.444157],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_e0f29789304e9ef575863303aabdbb92 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3a3def5a6fa17bfb0713a8342a8c8686 = $(`<div id="html_3a3def5a6fa17bfb0713a8342a8c8686" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Belgrano<br>     <b>Precio m²:</b> 1871<br>     <b>Percentil Barrio:</b> 0.06<br>     <b>Score:</b> 7.5<br>     <b>Ambientes:</b> 2.0<br>     <b>Sup Total:</b> 85.0 m²     </div>`)[0];
+                popup_e0f29789304e9ef575863303aabdbb92.setContent(html_3a3def5a6fa17bfb0713a8342a8c8686);
+            
+        
+
+        circle_marker_9af3a89e8dbd8d1150182e584d93366c.bindPopup(popup_e0f29789304e9ef575863303aabdbb92)
+        ;
+
+        
+    
+    
+            var circle_marker_25ddb623d0f3dbd8d747648a70c9af3b = L.circleMarker(
+                [-34.57376, -58.43813],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.0, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_b67834c2e8ab9e6a8f73a83c22cd259b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f75c3a43d188d03b80bbbb47adf67e67 = $(`<div id="html_f75c3a43d188d03b80bbbb47adf67e67" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Belgrano<br>     <b>Precio m²:</b> 1990<br>     <b>Percentil Barrio:</b> 0.09<br>     <b>Score:</b> 7.0<br>     <b>Ambientes:</b> 4.0<br>     <b>Sup Total:</b> 100.0 m²     </div>`)[0];
+                popup_b67834c2e8ab9e6a8f73a83c22cd259b.setContent(html_f75c3a43d188d03b80bbbb47adf67e67);
+            
+        
+
+        circle_marker_25ddb623d0f3dbd8d747648a70c9af3b.bindPopup(popup_b67834c2e8ab9e6a8f73a83c22cd259b)
+        ;
+
+        
+    
+    
+            var circle_marker_9af39aeb794dfe93f642a723f6cd6361 = L.circleMarker(
+                [-34.574738, -58.462753],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_5e0596a821ca81ba17b93552afc39fa0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9c684eada276f73afb9190a2118c9f00 = $(`<div id="html_9c684eada276f73afb9190a2118c9f00" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Belgrano<br>     <b>Precio m²:</b> 1128<br>     <b>Percentil Barrio:</b> 0.00<br>     <b>Score:</b> 6.5<br>     <b>Ambientes:</b> 3.0<br>     <b>Sup Total:</b> 266.0 m²     </div>`)[0];
+                popup_5e0596a821ca81ba17b93552afc39fa0.setContent(html_9c684eada276f73afb9190a2118c9f00);
+            
+        
+
+        circle_marker_9af39aeb794dfe93f642a723f6cd6361.bindPopup(popup_5e0596a821ca81ba17b93552afc39fa0)
+        ;
+
+        
+    
+    
+            var circle_marker_f8178cb37725e5d9f2829451f5367dc7 = L.circleMarker(
+                [-34.593052, -58.40672],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.0, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_c6cc3fbcc4570bab3a508015312394d6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_68c1595c07d8a0d9a06796c15bde33f0 = $(`<div id="html_68c1595c07d8a0d9a06796c15bde33f0" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Recoleta<br>     <b>Precio m²:</b> 1682<br>     <b>Percentil Barrio:</b> 0.05<br>     <b>Score:</b> 7.0<br>     <b>Ambientes:</b> 4.0<br>     <b>Sup Total:</b> 129.0 m²     </div>`)[0];
+                popup_c6cc3fbcc4570bab3a508015312394d6.setContent(html_68c1595c07d8a0d9a06796c15bde33f0);
+            
+        
+
+        circle_marker_f8178cb37725e5d9f2829451f5367dc7.bindPopup(popup_c6cc3fbcc4570bab3a508015312394d6)
+        ;
+
+        
+    
+    
+            var circle_marker_4e8c815b5c91a695a2c7274dd35d60e8 = L.circleMarker(
+                [-34.61641, -58.45992],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_166c8fbfe046a23f491f63ac86832a9e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c163840d18d889153c1496225e0c714c = $(`<div id="html_c163840d18d889153c1496225e0c714c" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Caballito<br>     <b>Precio m²:</b> 1219<br>     <b>Percentil Barrio:</b> 0.02<br>     <b>Score:</b> 8.5<br>     <b>Ambientes:</b> 4.0<br>     <b>Sup Total:</b> 201.0 m²     </div>`)[0];
+                popup_166c8fbfe046a23f491f63ac86832a9e.setContent(html_c163840d18d889153c1496225e0c714c);
+            
+        
+
+        circle_marker_4e8c815b5c91a695a2c7274dd35d60e8.bindPopup(popup_166c8fbfe046a23f491f63ac86832a9e)
+        ;
+
+        
+    
+    
+            var circle_marker_05e74441428ee85fd494d342534a509f = L.circleMarker(
+                [-34.57012, -58.49788],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_8c7a0bf9db01acc285d8b1f8122e2e9a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_107d96248441daad23a8e8b1ce468b56 = $(`<div id="html_107d96248441daad23a8e8b1ce468b56" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Villa Urquiza<br>     <b>Precio m²:</b> 1762<br>     <b>Percentil Barrio:</b> 0.08<br>     <b>Score:</b> 7.5<br>     <b>Ambientes:</b> 4.0<br>     <b>Sup Total:</b> 193.0 m²     </div>`)[0];
+                popup_8c7a0bf9db01acc285d8b1f8122e2e9a.setContent(html_107d96248441daad23a8e8b1ce468b56);
+            
+        
+
+        circle_marker_05e74441428ee85fd494d342534a509f.bindPopup(popup_8c7a0bf9db01acc285d8b1f8122e2e9a)
+        ;
+
+        
+    
+    
+            var circle_marker_e75a70d1f82db5f9fb0f641f0bd1f174 = L.circleMarker(
+                [-34.57452, -58.48674],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_9c242bf8245428baf1713ab125a896f0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c515510584fba9f24fc1be855b0f0d44 = $(`<div id="html_c515510584fba9f24fc1be855b0f0d44" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Villa Urquiza<br>     <b>Precio m²:</b> 1308<br>     <b>Percentil Barrio:</b> 0.01<br>     <b>Score:</b> 6.5<br>     <b>Ambientes:</b> 4.0<br>     <b>Sup Total:</b> 198.0 m²     </div>`)[0];
+                popup_9c242bf8245428baf1713ab125a896f0.setContent(html_c515510584fba9f24fc1be855b0f0d44);
+            
+        
+
+        circle_marker_e75a70d1f82db5f9fb0f641f0bd1f174.bindPopup(popup_9c242bf8245428baf1713ab125a896f0)
+        ;
+
+        
+    
+    
+            var circle_marker_2ff3d10b00490ddd33a57254a545370c = L.circleMarker(
+                [-34.55981, -58.48146],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_d670920a301a3c1f3a0d0d28a0fa6c15 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f392a59e63d7400b0ce0ac00569f53a6 = $(`<div id="html_f392a59e63d7400b0ce0ac00569f53a6" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Villa Urquiza<br>     <b>Precio m²:</b> 1700<br>     <b>Percentil Barrio:</b> 0.06<br>     <b>Score:</b> 6.5<br>     <b>Ambientes:</b> 1.0<br>     <b>Sup Total:</b> 45.0 m²     </div>`)[0];
+                popup_d670920a301a3c1f3a0d0d28a0fa6c15.setContent(html_f392a59e63d7400b0ce0ac00569f53a6);
+            
+        
+
+        circle_marker_2ff3d10b00490ddd33a57254a545370c.bindPopup(popup_d670920a301a3c1f3a0d0d28a0fa6c15)
+        ;
+
+        
+    
+    
+            var circle_marker_a492094416acdd27251d1f1f27ecf9e4 = L.circleMarker(
+                [-34.61767, -58.42193],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_b01e349092ff64aa78eaab953c6e4ed6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6de6d9d7667fad9d76adc2bba58aed55 = $(`<div id="html_6de6d9d7667fad9d76adc2bba58aed55" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Almagro<br>     <b>Precio m²:</b> 1412<br>     <b>Percentil Barrio:</b> 0.06<br>     <b>Score:</b> 7.5<br>     <b>Ambientes:</b> 3.0<br>     <b>Sup Total:</b> 85.0 m²     </div>`)[0];
+                popup_b01e349092ff64aa78eaab953c6e4ed6.setContent(html_6de6d9d7667fad9d76adc2bba58aed55);
+            
+        
+
+        circle_marker_a492094416acdd27251d1f1f27ecf9e4.bindPopup(popup_b01e349092ff64aa78eaab953c6e4ed6)
+        ;
+
+        
+    
+    
+            var circle_marker_6ea995c59e062bb05fef66db35e03a08 = L.circleMarker(
+                [-34.63216, -58.459923],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_a9d26884119f61a7f0b825ef428c11ac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e0b0279144c18af35ccad7afa0aa3569 = $(`<div id="html_e0b0279144c18af35ccad7afa0aa3569" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Flores<br>     <b>Precio m²:</b> 1123<br>     <b>Percentil Barrio:</b> 0.05<br>     <b>Score:</b> 7.5<br>     <b>Ambientes:</b> 5.0<br>     <b>Sup Total:</b> 285.0 m²     </div>`)[0];
+                popup_a9d26884119f61a7f0b825ef428c11ac.setContent(html_e0b0279144c18af35ccad7afa0aa3569);
+            
+        
+
+        circle_marker_6ea995c59e062bb05fef66db35e03a08.bindPopup(popup_a9d26884119f61a7f0b825ef428c11ac)
+        ;
+
+        
+    
+    
+            var circle_marker_ce128165fe4684424d3989444a1d0417 = L.circleMarker(
+                [-34.62934, -58.46508],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_2a80d9b67cf8db33eadc6c223ac33d06 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a515f8a171a619b4d97a193e7a2ebefe = $(`<div id="html_a515f8a171a619b4d97a193e7a2ebefe" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Flores<br>     <b>Precio m²:</b> 1152<br>     <b>Percentil Barrio:</b> 0.07<br>     <b>Score:</b> 6.5<br>     <b>Ambientes:</b> 4.0<br>     <b>Sup Total:</b> 138.0 m²     </div>`)[0];
+                popup_2a80d9b67cf8db33eadc6c223ac33d06.setContent(html_a515f8a171a619b4d97a193e7a2ebefe);
+            
+        
+
+        circle_marker_ce128165fe4684424d3989444a1d0417.bindPopup(popup_2a80d9b67cf8db33eadc6c223ac33d06)
+        ;
+
+        
+    
+    
+            var circle_marker_73674cbfd16184a80a40fa2e6f2152f1 = L.circleMarker(
+                [-34.54935, -58.46682],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_5d800b35be250703dd35a88db29c95bd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_87c44666cc63e7baeba2994494d553a6 = $(`<div id="html_87c44666cc63e7baeba2994494d553a6" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Nuñez<br>     <b>Precio m²:</b> 1300<br>     <b>Percentil Barrio:</b> 0.02<br>     <b>Score:</b> 6.5<br>     <b>Ambientes:</b> 2.0<br>     <b>Sup Total:</b> 150.0 m²     </div>`)[0];
+                popup_5d800b35be250703dd35a88db29c95bd.setContent(html_87c44666cc63e7baeba2994494d553a6);
+            
+        
+
+        circle_marker_73674cbfd16184a80a40fa2e6f2152f1.bindPopup(popup_5d800b35be250703dd35a88db29c95bd)
+        ;
+
+        
+    
+    
+            var circle_marker_6d65adfc37aa2883fbd67fb494010fa1 = L.circleMarker(
+                [-34.54843, -58.462124],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.0, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_a46ca561359e5552b89eb9f6f6330fa6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f9a63f216d04e098d7d5198694e3631e = $(`<div id="html_f9a63f216d04e098d7d5198694e3631e" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Nuñez<br>     <b>Precio m²:</b> 1897<br>     <b>Percentil Barrio:</b> 0.08<br>     <b>Score:</b> 7.0<br>     <b>Ambientes:</b> 2.0<br>     <b>Sup Total:</b> 116.0 m²     </div>`)[0];
+                popup_a46ca561359e5552b89eb9f6f6330fa6.setContent(html_f9a63f216d04e098d7d5198694e3631e);
+            
+        
+
+        circle_marker_6d65adfc37aa2883fbd67fb494010fa1.bindPopup(popup_a46ca561359e5552b89eb9f6f6330fa6)
+        ;
+
+        
+    
+    
+            var circle_marker_387e46e57f8b15db80b4d88ac5da5e43 = L.circleMarker(
+                [-34.54636, -58.46085],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_14c9bde23a429470b3bb1c726106dc06 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd0c65d0590d3d026a2d138233fc72c6 = $(`<div id="html_fd0c65d0590d3d026a2d138233fc72c6" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Nuñez<br>     <b>Precio m²:</b> 1899<br>     <b>Percentil Barrio:</b> 0.08<br>     <b>Score:</b> 6.0<br>     <b>Ambientes:</b> 4.0<br>     <b>Sup Total:</b> 79.0 m²     </div>`)[0];
+                popup_14c9bde23a429470b3bb1c726106dc06.setContent(html_fd0c65d0590d3d026a2d138233fc72c6);
+            
+        
+
+        circle_marker_387e46e57f8b15db80b4d88ac5da5e43.bindPopup(popup_14c9bde23a429470b3bb1c726106dc06)
+        ;
+
+        
+    
+    
+            var circle_marker_ccdb414adfb04ba9233a00993f51f58c = L.circleMarker(
+                [-34.53984, -58.47432],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_ce76c7c2f6abd3f099b8c0d3aa933366 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3bf1eaa93801a214a7127d15440eb8a1 = $(`<div id="html_3bf1eaa93801a214a7127d15440eb8a1" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Nuñez<br>     <b>Precio m²:</b> 1862<br>     <b>Percentil Barrio:</b> 0.06<br>     <b>Score:</b> 6.5<br>     <b>Ambientes:</b> 3.0<br>     <b>Sup Total:</b> 141.0 m²     </div>`)[0];
+                popup_ce76c7c2f6abd3f099b8c0d3aa933366.setContent(html_3bf1eaa93801a214a7127d15440eb8a1);
+            
+        
+
+        circle_marker_ccdb414adfb04ba9233a00993f51f58c.bindPopup(popup_ce76c7c2f6abd3f099b8c0d3aa933366)
+        ;
+
+        
+    
+    
+            var circle_marker_e8e44dfb7d3bba8f97f9974dd94386b0 = L.circleMarker(
+                [-34.61626, -58.367718],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_44dd7d38dfb77883c47df132de26bb62 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_018f278b17e7fe32c4918afc9626557f = $(`<div id="html_018f278b17e7fe32c4918afc9626557f" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Puerto Madero<br>     <b>Precio m²:</b> 3818<br>     <b>Percentil Barrio:</b> 0.09<br>     <b>Score:</b> 7.5<br>     <b>Ambientes:</b> 2.0<br>     <b>Sup Total:</b> 55.0 m²     </div>`)[0];
+                popup_44dd7d38dfb77883c47df132de26bb62.setContent(html_018f278b17e7fe32c4918afc9626557f);
+            
+        
+
+        circle_marker_e8e44dfb7d3bba8f97f9974dd94386b0.bindPopup(popup_44dd7d38dfb77883c47df132de26bb62)
+        ;
+
+        
+    
+    
+            var circle_marker_3eed76c9cdc0d6d8eb1f29153ecf61f9 = L.circleMarker(
+                [-34.60715, -58.36653],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_add2a5d7194d26bc2466595bd63dc191 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7789f09a7531984b3ba01dddbf37a31c = $(`<div id="html_7789f09a7531984b3ba01dddbf37a31c" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Puerto Madero<br>     <b>Precio m²:</b> 3699<br>     <b>Percentil Barrio:</b> 0.07<br>     <b>Score:</b> 6.0<br>     <b>Ambientes:</b> 3.0<br>     <b>Sup Total:</b> 146.0 m²     </div>`)[0];
+                popup_add2a5d7194d26bc2466595bd63dc191.setContent(html_7789f09a7531984b3ba01dddbf37a31c);
+            
+        
+
+        circle_marker_3eed76c9cdc0d6d8eb1f29153ecf61f9.bindPopup(popup_add2a5d7194d26bc2466595bd63dc191)
+        ;
+
+        
+    
+    
+            var circle_marker_929aa0249a37b76b59bdd3b002f26525 = L.circleMarker(
+                [-34.61278, -58.36231],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.0, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_5a4308d25ac890a97eb93e25a9d9fa69 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ac13e19e2aba5a58c930bf14c0879c01 = $(`<div id="html_ac13e19e2aba5a58c930bf14c0879c01" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Puerto Madero<br>     <b>Precio m²:</b> 3879<br>     <b>Percentil Barrio:</b> 0.10<br>     <b>Score:</b> 7.0<br>     <b>Ambientes:</b> 2.0<br>     <b>Sup Total:</b> 116.0 m²     </div>`)[0];
+                popup_5a4308d25ac890a97eb93e25a9d9fa69.setContent(html_ac13e19e2aba5a58c930bf14c0879c01);
+            
+        
+
+        circle_marker_929aa0249a37b76b59bdd3b002f26525.bindPopup(popup_5a4308d25ac890a97eb93e25a9d9fa69)
+        ;
+
+        
+    
+    
+            var circle_marker_b68f9a797d2d2cc9bab8b642f4215080 = L.circleMarker(
+                [-34.60943, -58.36397],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_1e97bd7b9e7b60c5fd818395c9eddac2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ca178f64c63163df528deddacdf337d2 = $(`<div id="html_ca178f64c63163df528deddacdf337d2" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Puerto Madero<br>     <b>Precio m²:</b> 3351<br>     <b>Percentil Barrio:</b> 0.03<br>     <b>Score:</b> 8.0<br>     <b>Ambientes:</b> 1.0<br>     <b>Sup Total:</b> 94.0 m²     </div>`)[0];
+                popup_1e97bd7b9e7b60c5fd818395c9eddac2.setContent(html_ca178f64c63163df528deddacdf337d2);
+            
+        
+
+        circle_marker_b68f9a797d2d2cc9bab8b642f4215080.bindPopup(popup_1e97bd7b9e7b60c5fd818395c9eddac2)
+        ;
+
+        
+    
+    
+            var circle_marker_6265750451945b47bd69eafce908d1b9 = L.circleMarker(
+                [-34.59949, -58.36454],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_0e904795d95526a3b05ccdebfe90516b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_08cb7f41dad186d37983278d833c5fa3 = $(`<div id="html_08cb7f41dad186d37983278d833c5fa3" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Puerto Madero<br>     <b>Precio m²:</b> 3924<br>     <b>Percentil Barrio:</b> 0.10<br>     <b>Score:</b> 6.0<br>     <b>Ambientes:</b> 3.0<br>     <b>Sup Total:</b> 145.0 m²     </div>`)[0];
+                popup_0e904795d95526a3b05ccdebfe90516b.setContent(html_08cb7f41dad186d37983278d833c5fa3);
+            
+        
+
+        circle_marker_6265750451945b47bd69eafce908d1b9.bindPopup(popup_0e904795d95526a3b05ccdebfe90516b)
+        ;
+
+        
+    
+    
+            var circle_marker_919170249e45ff39b906c56597841755 = L.circleMarker(
+                [-34.622093, -58.36525],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_c95a8fe935739d2ea7c78dbb12b95208 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_05cf72b30adb36fd0c9c9f4c278512db = $(`<div id="html_05cf72b30adb36fd0c9c9f4c278512db" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Puerto Madero<br>     <b>Precio m²:</b> 3103<br>     <b>Percentil Barrio:</b> 0.02<br>     <b>Score:</b> 6.0<br>     <b>Ambientes:</b> 2.0<br>     <b>Sup Total:</b> 58.0 m²     </div>`)[0];
+                popup_c95a8fe935739d2ea7c78dbb12b95208.setContent(html_05cf72b30adb36fd0c9c9f4c278512db);
+            
+        
+
+        circle_marker_919170249e45ff39b906c56597841755.bindPopup(popup_c95a8fe935739d2ea7c78dbb12b95208)
+        ;
+
+        
+    
+    
+            var circle_marker_b4f68cc04eafe1cedc1e69f0af8ffe41 = L.circleMarker(
+                [-34.61878, -58.36545],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_6ed5e421405ffdbe240e11583d4c1f0d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb7ad5857ed057c4aec91ffac6c38595 = $(`<div id="html_bb7ad5857ed057c4aec91ffac6c38595" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Puerto Madero<br>     <b>Precio m²:</b> 1669<br>     <b>Percentil Barrio:</b> 0.01<br>     <b>Score:</b> 6.0<br>     <b>Ambientes:</b> 3.0<br>     <b>Sup Total:</b> 263.0 m²     </div>`)[0];
+                popup_6ed5e421405ffdbe240e11583d4c1f0d.setContent(html_bb7ad5857ed057c4aec91ffac6c38595);
+            
+        
+
+        circle_marker_b4f68cc04eafe1cedc1e69f0af8ffe41.bindPopup(popup_6ed5e421405ffdbe240e11583d4c1f0d)
+        ;
+
+        
+    
+    
+            var circle_marker_ad4e1831bf859c60b1a0e00987aed578 = L.circleMarker(
+                [-34.61629, -58.36761],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.0, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_8ccd68bec8623ca8a58f796443302d4d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f3cd965c2a93bfc515d260d42833d0d7 = $(`<div id="html_f3cd965c2a93bfc515d260d42833d0d7" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Puerto Madero<br>     <b>Precio m²:</b> 3500<br>     <b>Percentil Barrio:</b> 0.04<br>     <b>Score:</b> 6.0<br>     <b>Ambientes:</b> 4.0<br>     <b>Sup Total:</b> 200.0 m²     </div>`)[0];
+                popup_8ccd68bec8623ca8a58f796443302d4d.setContent(html_f3cd965c2a93bfc515d260d42833d0d7);
+            
+        
+
+        circle_marker_ad4e1831bf859c60b1a0e00987aed578.bindPopup(popup_8ccd68bec8623ca8a58f796443302d4d)
+        ;
+
+        
+    
+    
+            var circle_marker_0ad10422cac098a76ba7cfd5e83f8336 = L.circleMarker(
+                [-34.60483, -58.36689],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_4d946a2bf6d5840c770e9aab3054dc97 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_acf637379afab9d739ff0d44b2ba7dff = $(`<div id="html_acf637379afab9d739ff0d44b2ba7dff" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Puerto Madero<br>     <b>Precio m²:</b> 3648<br>     <b>Percentil Barrio:</b> 0.06<br>     <b>Score:</b> 8.0<br>     <b>Ambientes:</b> 2.0<br>     <b>Sup Total:</b> 145.0 m²     </div>`)[0];
+                popup_4d946a2bf6d5840c770e9aab3054dc97.setContent(html_acf637379afab9d739ff0d44b2ba7dff);
+            
+        
+
+        circle_marker_0ad10422cac098a76ba7cfd5e83f8336.bindPopup(popup_4d946a2bf6d5840c770e9aab3054dc97)
+        ;
+
+        
+    
+    
+            var circle_marker_104dfe98f34766ff425e82fcfff72980 = L.circleMarker(
+                [-34.62003, -58.36497],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.0, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_d31b4c9c0cf1f093864eed7b22f72a82 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8def9140164ea5153f12af040d1d1adc = $(`<div id="html_8def9140164ea5153f12af040d1d1adc" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Puerto Madero<br>     <b>Precio m²:</b> 3723<br>     <b>Percentil Barrio:</b> 0.08<br>     <b>Score:</b> 8.0<br>     <b>Ambientes:</b> 2.0<br>     <b>Sup Total:</b> 47.0 m²     </div>`)[0];
+                popup_d31b4c9c0cf1f093864eed7b22f72a82.setContent(html_8def9140164ea5153f12af040d1d1adc);
+            
+        
+
+        circle_marker_104dfe98f34766ff425e82fcfff72980.bindPopup(popup_d31b4c9c0cf1f093864eed7b22f72a82)
+        ;
+
+        
+    
+    
+            var circle_marker_a053f7640fa3f11189e74c59996b2fa4 = L.circleMarker(
+                [-34.619175, -58.360405],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "yellow", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_500241a8ae9096140f4f4aa15572237e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb2e83211261f83d18b6d702dd32941e = $(`<div id="html_bb2e83211261f83d18b6d702dd32941e" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Puerto Madero<br>     <b>Precio m²:</b> 3579<br>     <b>Percentil Barrio:</b> 0.05<br>     <b>Score:</b> 8.5<br>     <b>Ambientes:</b> 2.0<br>     <b>Sup Total:</b> 95.0 m²     </div>`)[0];
+                popup_500241a8ae9096140f4f4aa15572237e.setContent(html_bb2e83211261f83d18b6d702dd32941e);
+            
+        
+
+        circle_marker_a053f7640fa3f11189e74c59996b2fa4.bindPopup(popup_500241a8ae9096140f4f4aa15572237e)
+        ;
+
+        
+    
+    
+            var circle_marker_6230b860be1a3e3abaab332d32ac348d = L.circleMarker(
+                [-34.61625, -58.36126],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.5, "stroke": true, "weight": 1}
+            ).addTo(map_f97105c252b729b3129bd299d6f46dc3);
+        
+    
+        var popup_ed26b01c166ebbe2c901db080631475c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_42c0956354841e6893385657aeaf4e1d = $(`<div id="html_42c0956354841e6893385657aeaf4e1d" style="width: 100.0%; height: 100.0%;">     <b>Barrio:</b> Puerto Madero<br>     <b>Precio m²:</b> 3667<br>     <b>Percentil Barrio:</b> 0.06<br>     <b>Score:</b> 6.5<br>     <b>Ambientes:</b> 2.0<br>     <b>Sup Total:</b> 60.0 m²     </div>`)[0];
+                popup_ed26b01c166ebbe2c901db080631475c.setContent(html_42c0956354841e6893385657aeaf4e1d);
+            
+        
+
+        circle_marker_6230b860be1a3e3abaab332d32ac348d.bindPopup(popup_ed26b01c166ebbe2c901db080631475c)
+        ;
+
+        
+    
+</script>
+</html>
